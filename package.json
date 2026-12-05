@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.132.0",
-    "electron": "^44.11.6",
+    "electron": "^44.12.0",
     "electron-builder": "^26.18.0"
   },
   "build": {
