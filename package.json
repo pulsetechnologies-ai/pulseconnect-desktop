@@ -88,5 +88,9 @@
       "category": "Network",
       "artifactName": "PulseConnect.${ext}"
     }
+  },
+  "overrides": {
+    "tar": "8.1.9",
+    "cross-spawn": "^7.1.2"
   }
 }
